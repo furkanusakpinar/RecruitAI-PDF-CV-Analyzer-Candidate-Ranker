@@ -1,0 +1,55 @@
+# API Keys and Secrets (CRITICAL - DO NOT COMMIT TO GITHUB)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.local
+
+# Python environment and compilation cache
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies and build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+dist-ssr/
+build/
+.next/
+out/
+
+# Editor and OS files
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Logs and test outputs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+backend/*.pdf
+!backend/Ahmet_Yilmaz.pdf
+!backend/Zeynep_Kaya.pdf
+!backend/Can_Demir.pdf
