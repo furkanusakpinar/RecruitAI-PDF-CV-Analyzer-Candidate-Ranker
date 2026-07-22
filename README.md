@@ -174,8 +174,4 @@ RecruitAI-PDF-CV-Analyzer-Candidate-Ranker/
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 </div>
